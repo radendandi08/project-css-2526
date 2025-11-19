@@ -1,0 +1,184 @@
+.body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f6fff6;
+    color: #333;
+  }
+  
+  /* Header */
+  header {
+    background: #1c8a4c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+  }
+  header .logo {
+    display: flex;
+    align-items: center;
+  }
+  header .logo img {
+    height: 50px;
+    margin-right: 10px;
+  }
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 5px 10px;
+    transition: 0.3s;
+  }
+  header nav a:hover,
+  header nav a.active {
+    background: #145d33;
+    border-radius: 5px;
+  }
+  
+  /* Home */
+  .hero {
+    text-align: center;
+    padding: 5px 20px;
+    background: linear-gradient(to bottom, #d8f8d8, #f6fff6);
+  }
+
+  .hero h2 {
+    color: #145d33;
+  }
+  .hero .btn {
+    display: inline-block;
+    background: #1c8a4c;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    margin-bottom: 5%;
+  }
+  
+  /* Content */
+  .content {
+    padding: 40px 20px;
+    text-align: center;
+  }
+  .layanan-list {
+    list-style: none;
+    padding: 0;
+  }
+  .layanan-list li {
+    background: #e6f6ea;
+    margin: 10px auto;
+    padding: 15px;
+    width: 70%;
+    box-shadow: black 2px 4px 8px;
+    border-radius: 20px;
+    border: 2px solid black;
+    margin-bottom: auto;
+  }
+  
+  /* Testimoni */
+  .testimoni-box {
+    background: #e6f6ea;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 70%;
+    box-shadow: black 2px 4px 8px;
+  }
+  
+  /* Contact form */
+  .contact-form {
+    width: 80%;
+    max-width: 500px;
+    margin: 0 auto 40px;
+    text-align: left;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #000000;
+    box-shadow: black 2px 4px 8px;
+    border: 2px solid black;
+  }
+  .contact-form button {
+    background: #1c8a4c;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .contact-form button:hover {
+    background: #145d33;
+  }
+  
+  /* Footer */
+  footer {
+    margin-top: 5%;
+    background: #145d33;
+    color: white;
+    text-align: center;
+    padding: 10px 20px;
+  }
+  
+  /* Hasil kontak */
+  .hasil {
+    text-align: center;
+    background: #e7fbe7;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .thanks-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  }
+  .btn {
+    background: #1c8a4c;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 8px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    header {
+      flex-direction: column;
+    }
+    .services-list li,
+    .testimoni-box 
+    {
+      width: 90%;
+    }
+  }
+
+  .gambar img{
+    width: 75%;
+    align-content: center;
+    border: 2px solid black;
+    border-radius: 30px;
+    box-shadow: 2px 8px 10px black;
+    width: 50%;
+    gap: 20px;
+  }
+  
+  .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .portofolio img{
+    width: 100%;
+    box-shadow: 2px 4px 8px;
+    border: 2px solid black;
+    border-radius: 30px;
+    padding: 10px;
+  }
